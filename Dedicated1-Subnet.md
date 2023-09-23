@@ -1,4 +1,6 @@
-# Services that can be deployed into a virtual network
+# Deploy dedicated Azure services into virtual networks:
+
+Dedicated' implies that only service specific resources can be deployed in this subnet and can't be combined with customer VM/VMSSs
 
 |Category | Service 
 |-- | -- |
