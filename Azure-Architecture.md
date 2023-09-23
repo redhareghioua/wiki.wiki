@@ -17,7 +17,12 @@
 | Web | [API Management](https://learn.microsoft.com/en-us/azure/api-management/api-management-using-with-vnet?toc=/azure/virtual-network/toc.json) |
 | | [API Management](https://learn.microsoft.com/en-us/azure/api-management/api-management-using-with-vnet?toc=/azure/virtual-network/toc.json) |
 | | [Web Apps](https://learn.microsoft.com/en-us/azure/app-service/overview-vnet-integration?toc=/azure/virtual-network/toc.json) |
-| | |
-| | |
-| | |
-| | |
+| | [App Service Environment](https://learn.microsoft.com/en-us/azure/app-service/overview-vnet-integration?toc=/azure/virtual-network/toc.json)|
+| | [Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/connect-virtual-network-vnet-isolated-environment-overview?toc=/azure/virtual-network/toc.json)|
+| | [Azure Container Apps environments](https://learn.microsoft.com/en-us/azure/container-apps/networking) |
+|Hosted |[Azure Dedicated HSM](https://learn.microsoft.com/en-us/azure/dedicated-hsm/?toc=/azure/virtual-network/toc.json) |
+| | [Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-introduction?toc=/azure/virtual-network/toc.json) |
+| Azure Spring Apps | [Deploy in Azure virtual network (VNet injection)](https://learn.microsoft.com/en-us/azure/spring-apps/how-to-deploy-in-azure-virtual-network)|
+|Virtual desktop infrastructure  | [Azure Lab Services](https://learn.microsoft.com/en-us/azure/lab-services/how-to-connect-vnet-injection)|
+| DevOps | [Azure Load Testing](https://learn.microsoft.com/en-us/azure/load-testing/concept-azure-load-testing-vnet-injection)|
+
