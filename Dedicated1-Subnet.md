@@ -28,3 +28,15 @@ Dedicated' implies that only service specific resources can be deployed in this 
 |Virtual desktop infrastructure  | [Azure Lab Services](https://learn.microsoft.com/en-us/azure/lab-services/how-to-connect-vnet-injection)|
 | DevOps | [Azure Load Testing](https://learn.microsoft.com/en-us/azure/load-testing/concept-azure-load-testing-vnet-injection)|
 
+
+
+It's recommended as a best practice to have these services in a dedicated subnet, but not a mandatory requirement imposed by the service
+
+
+|Category | Service 
+|-- | -- |
+| compute | [Azure Batch](https://learn.microsoft.com/en-us/azure/batch/nodes-and-pools?toc=/azure/virtual-network/toc.json#virtual-network-vnet-and-firewall-configuration) |
+|Analytics | [Azure HDInsight](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-plan-virtual-network-deployment?toc=/azure/virtual-network/toc.json)|
+| | [Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/scenarios/what-is-azure-databricks?toc=%2fazure%2fvirtual-network%2ftoc.json)|
+| Containers | [Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/concepts-network?toc=/azure/virtual-network/toc.json) |
+
