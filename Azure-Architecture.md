@@ -2,16 +2,16 @@
 
 |Category | Service 
 |-- | -- |
-|**Network **| Application Gateway |
-| | WAFAzure Bastion |
-| | Azure Firewall |
-| |Azure Route Server |
-| |ExpressRoute Gateway |
-| |VPN Gateway | 
-|**Data **| RedisCache|
-| | Azure SQL Managed Instance|
-| | Azure Database for MySQL - Flexible Server|
-| | Azure Database for PostgreSQL - Flexible Server |
+|**Network **| [Application Gateway - WAF](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-ilb-arm?toc=/azure/virtual-network/toc.json) |
+| | [Azure Bastion](https://learn.microsoft.com/en-us/azure/bastion/bastion-overview?toc=/azure/virtual-network/toc.json) |
+| | [Azure Firewall](https://learn.microsoft.com/en-us/azure/firewall/overview?toc=/azure/virtual-network/toc.json) |
+| | [Azure Route Server](https://learn.microsoft.com/en-us/azure/route-server/overview?toc=/azure/virtual-network/toc.json) |
+| | [ExpressRoute Gateway](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-about-virtual-network-gateways) |
+| | [VPN Gateway](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways?toc=/azure/virtual-network/toc.json) | 
+|**Data **| [RedisCache](https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/cache-how-to-premium-vnet?toc=/azure/virtual-network/toc.json)|
+| | [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/connectivity-architecture-overview?toc=%2fazure%2fvirtual-network%2ftoc.json)|
+| | [Azure Database for MySQL - Flexible Server](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-networking-vnet) |
+| | [Azure Database for PostgreSQL - Flexible Server](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-networking#private-access-vnet-integration) |
 |Containers | [Azure Container Instance (ACI)](https://www.aka.ms/acivnet) |
 | | Network CNI [plug-in](https://github.com/Azure/acs-engine/tree/master/examples/vnet)|
 | Web | [API Management](https://learn.microsoft.com/en-us/azure/api-management/api-management-using-with-vnet?toc=/azure/virtual-network/toc.json) |
