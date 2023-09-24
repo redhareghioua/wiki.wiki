@@ -25,3 +25,29 @@ Azure AD groups have the following settings available:
 * * Licenses: This setting displays the licenses that are assigned to the group, which group members will inherit automatically.
 * * Azure role assignments: This setting displays the resources of a subscription level to which the group members have access.
 * * Dynamic membership rules: This setting displays the configuration rules; for dynamic groups, this is where you can change the configuration rules, which will affect the members of the group.
+
+
+## Managing device settings
+Azure AD offers the ability to ensure that users are accessing Azure resources from devices that meet corporate security and compliance standards. Device management is the foundation of device-based conditional access, where you can ensure that access to the resources in your environment is only possible from managed devices.
+
+Device settings can be managed from the Azure portal. To manage your device settings, your device needs to be registered or joined to Azure AD.
+
+To manage the device settings from the Azure portal, you have to perform the following steps:
+
+1. Navigate to the Azure portal by opening https://portal.azure.com/.
+2. In the left-hand menu, select Azure Active Directory.
+3. In the Azure AD Overview blade, under Manage, select Devices, as follows:
+
+![image](https://github.com/redhareghioua/wiki/assets/7487373/6f5443e9-541c-40a7-8576-758920f1cc77)
+
+
+The device management blade will open. Here, you can configure your device management settings, locate your devices, perform device management tasks, and review the device management-related audit logs.
+
+
+4.  To configure the device settings, select Device settings from the left-hand menu. From here, you can configure the following settings, which are shown in the following screenshot:
+Users may join devices to Azure AD: Here, you can set which users can join their devices to Azure AD. This setting is only applicable to Azure AD join on Windows 10.
+* * * Users may register their devices with Azure AD: This setting needs to be configured to allow devices to be registered with Azure AD. There are two options here: None, that is, devices are not allowed to register when they are not Azure AD joined or hybrid Azure AD joined, and All, that is, all devices are allowed to register. Enrollment with Microsoft Intune or MDM for Office 365 requires registration. If you have configured either of these services, All is selected and None is not available.
+* * * Require Multi-Factor Authentication to register or join devices with Azure AD: Here, you can request that the user is required to perform MFA when registering a device. Before you can enable this setting, MFA needs to be configured for the users who register their devices.
+* * * Maximum number of devices per user: This setting allows you to select the maximum number of devices that a user can have in Azure AD.
+* * * Manage Additional local administrators on all Azure AD joined devices: This setting allows you to add additional local administrators for Azure AD joined devices.
+* * * Manage Enterprise State Roaming settings: This setting provides users with a unified experience across all of their Windows devices and reduces the turnaround time when configuring new devices:
