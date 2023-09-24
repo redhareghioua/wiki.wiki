@@ -25,35 +25,35 @@ Figure 1.8 – An AU overview displaying the separation of users for US sales an
 
 Now, let's go ahead and create an AU via the Azure portal:
 
-Navigate to the Azure portal by opening a web browser and browsing to https://portal.azure.com/.
-In the left-hand menu, select Azure Active Directory.
-Under the Manage blade of Azure AD in the left-hand menu, select Administrative units and click on + Add:
+1- Navigate to the Azure portal by opening a web browser and browsing to https://portal.azure.com/.
+2- In the left-hand menu, select Azure Active Directory.
+3- Under the Manage blade of Azure AD in the left-hand menu, select Administrative units and click on + Add:
 ![image](https://github.com/redhareghioua/wiki/assets/7487373/0aec950b-e78b-4366-aec4-044c6aa51f8a)
 
 Figure 1.9 – The AU blade within Azure AD
 
-Enter a name for the group. I'm using South Africa Users. In the Description field, it is best practice to add a brief description of what this AU is going to be used for:
+4- Enter a name for the group. I'm using South Africa Users. In the Description field, it is best practice to add a brief description of what this AU is going to be used for:
 ![image](https://github.com/redhareghioua/wiki/assets/7487373/ebd8b704-c75c-4e1a-b1a4-160b6e10af91)
 
 Figure 1.10 – The creation blade for an AU
 
-Next, under Assign roles, add the users that you want to be administrators based on the available roles. Then, select Password administrator and choose PacktUser1.
-Click on Review + create:
+5- Next, under Assign roles, add the users that you want to be administrators based on the available roles. Then, select Password administrator and choose PacktUser1.
+6- Click on Review + create:
 ![image](https://github.com/redhareghioua/wiki/assets/7487373/9d5fb842-61cb-4275-a90c-eb82ab916466)
 
 Figure 1.11 – The AU summary page
 
-The next step is to add all the users you want PacktUser1 to manage; in our case, we need to add PacktUser1, PacktUser2, and PacktUser3. On the left-hand side, under Manage, click on Add member and select the members:
+7- The next step is to add all the users you want PacktUser1 to manage; in our case, we need to add PacktUser1, PacktUser2, and PacktUser3. On the left-hand side, under Manage, click on Add member and select the members:
 ![image](https://github.com/redhareghioua/wiki/assets/7487373/4dc7f229-c461-45c3-a7c7-0c876bc338d0)
 
 Figure 1.12 – Adding users to the AU
 
-Now you will see that all three users have been added to the AU:
+8- Now you will see that all three users have been added to the AU:
 ![image](https://github.com/redhareghioua/wiki/assets/7487373/d4248b6a-611e-462c-91d1-b395d721ba5f)
 
 Figure 1.13 – Displaying the users added to the AU
 
-You can now log in with PacktUser1, and you should be able to reset the password of PacktUser2.
+9- You can now log in with PacktUser1, and you should be able to reset the password of PacktUser2.
 Important Note
 
 Remember, you need to assign an Azure AD P1 license to administrators within the AU.
