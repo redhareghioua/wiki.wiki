@@ -54,3 +54,20 @@ Users may join devices to Azure AD: Here, you can set which users can join their
 
 
 ![image](https://github.com/redhareghioua/wiki/assets/7487373/11d17d04-7623-4486-90bb-717b4513f263)
+
+5- To locate your devices, under Manage, select All devices. In this overview, you will see all the joined and registered devices, as follows:
+
+![image](https://github.com/redhareghioua/wiki/assets/7487373/6024b4f3-c8ef-4633-b776-ab9a4021a264)
+
+
+6- Additionally, you can select the different devices from the list to get more detailed information about the device. From here, global administrators and cloud device administrators can disable or delete the device, as follows:
+
+![image](https://github.com/redhareghioua/wiki/assets/7487373/1b8bac8f-5fcb-4038-bfbe-5180b75eda83)
+
+
+7- To audit logs, under Activity, select Audit logs. From here, you can view and download the different log files. Additionally, you can create filters to search through the logs, as follows:
+
+![image](https://github.com/redhareghioua/wiki/assets/7487373/180f72df-f16c-4db8-bf0f-8d58a0cd0c9a)
+
+This concludes our section on how to manage your device settings via the Azure portal.
+
