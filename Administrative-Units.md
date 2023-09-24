@@ -1,7 +1,10 @@
-# The following roles can be assigned within an AU:
+# The following roles can be assigned within an AU
 
-|role |
--------
+![image](https://github.com/redhareghioua/wiki/assets/7487373/557af4af-dc5b-4f3d-ac4e-cf76d87a490a)
+
+
+| Role |
+|---|
 | Authentication administrator |
 | Groups administrator|
 | Help desk administrator|
